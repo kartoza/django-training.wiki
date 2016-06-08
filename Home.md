@@ -14,3 +14,6 @@ apt-get install build-essential  # we need make
 cp docker/71-apt-cacher-ng.template docker/71-apt-cacher-ng
 
 make deploy
+
+
+http://www.lutraconsulting.co.uk/blog/2014/10/17/getting-started-writing-qgis-python-plugins/
