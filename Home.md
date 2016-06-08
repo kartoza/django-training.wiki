@@ -9,3 +9,9 @@ curl -L https://github.com/docker/compose/releases/download/1.4.0/docker-compose
 
 chmod +x /usr/local/bin/docker-compose
 apt-get install build-essential  # we need make
+
+# In deployment directory
+
+cp docker/71-apt-cacher-ng.template docker/71-apt-cacher-ng
+
+make deploy
